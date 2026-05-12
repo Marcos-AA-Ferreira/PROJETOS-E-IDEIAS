@@ -1,0 +1,31 @@
+Criar o venv: py -m venv venv
+Ativado: venv\Scripts\Activate
+
+força ativação: Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+Acessa pasta: cd *nome da pasta* (sem os *)
+
+* Pip
+- Desintalar uma biblioteca: pip uninstall *nome da biblioteca*
+
+- 2Dfor3D.py
+    - pip install numpy opencv-python mayavi
+    - pip install PyQt5
+    - pip install configobj
+
+- audioBook.py
+     - pip install pyttsx3
+
+- LeitorDoc.py
+    - pip install PyPDF2 python-docx odfpy
+
+
+
+
+
+
+
+
+
+    pip install notebook jupyterlab
+    jupyter nbextension enable --py widgetsnbextension

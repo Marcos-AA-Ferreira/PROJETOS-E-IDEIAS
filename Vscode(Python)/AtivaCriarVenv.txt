@@ -1,0 +1,4 @@
+Criar o venv: py -m venv venv
+Ativado: venv\Scripts\Activate
+
+Acessa pasta: cd *nome da pasta* (sem os *)
